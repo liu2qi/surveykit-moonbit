@@ -1,0 +1,5 @@
+import {
+  "liu2qi/surveykit" @lib,
+}
+
+pkgtype(kind: "executable")
