@@ -1,0 +1,59 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "liu2qi/surveykit"
+
+// Values
+pub const PI : Double = 3.141592653589793
+
+pub fn angle_diff_deg(Double, Double) -> Double
+
+pub fn angle_sum_misclosure(Double, Int32) -> Double
+
+pub fn atan2_deg(Double, Double) -> Double
+
+pub fn azimuth_deg(Double, Double, Double, Double) -> Double
+
+pub fn back_azimuth_deg(Double) -> Double
+
+pub fn cos_deg(Double) -> Double
+
+pub fn deg_to_dms(Double) -> (Int32, Int32, Double)
+
+pub fn deg_to_rad(Double) -> Double
+
+pub fn distance(Double, Double, Double, Double) -> Double
+
+pub fn dms_to_deg(Int32, Int32, Double) -> Double?
+
+pub fn dms_to_deg_signed(Bool, Int32, Int32, Double) -> Double?
+
+pub fn format_dms(Double) -> String
+
+pub fn forward(Double, Double, Double, Double) -> (Double, Double)
+
+pub fn height_difference(Double, Double, Double, Double) -> Double
+
+pub fn horizontal_distance(Double, Double) -> Double
+
+pub fn normalize_deg(Double) -> Double
+
+pub fn parse_dms(String) -> Double?
+
+pub fn polygon_area(Array[(Double, Double)]) -> Double
+
+pub fn rad_to_deg(Double) -> Double
+
+pub fn sin_deg(Double) -> Double
+
+pub fn sqrt_d(Double) -> Double
+
+pub fn tan_deg(Double) -> Double
+
+pub fn traverse_closure(Array[(Double, Double)]) -> (Double, Double, Double, Double, Double)
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits
